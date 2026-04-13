@@ -16,6 +16,8 @@ The file `group9_full.sql` contains the final working schema, data, views, proce
 
 MySQL server-level security objects such as users, roles, and grants are verified separately using `security_checks.sql`.
 
+There is also a zipped folder that has been added containing everything.
+
 ## Group Members
 - Ebong Jesse Johnson - S2B23/017, B29784
 - Asingwire Arnold - S24B23/013,  B29664
